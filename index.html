@@ -212,7 +212,7 @@ footer h2 .r{color:var(--red)}
     <p class="hero-intro fade">Voici ma sélection pour Noël : <b>une montre, une belle paire de chaussures</b> et quelques basiques chics, sobres et soignés pour la semaine.</p>
     <div class="hero-img fade"><img id="heroimg" src="https://www.finsbury-shoes.com/cdn/shop/files/63.MocassinOSCARBordeaux_6__L1200xH1433.jpg?v=1791877883" alt="Mocassins Oscar bordeaux Finsbury"><span class="cap">Mocassin Oscar · Finsbury</span></div>
     <div class="stats fade">
-      <div class="stat"><b data-count="13">0</b><span>Pièces sur la liste</span></div>
+      <div class="stat"><b data-count="12">0</b><span>Pièces sur la liste</span></div>
       <div class="stat"><b>20 €</b><span>À partir de</span></div>
       <div class="stat"><b>M · 42 · 45</b><span>Haut · pantalon · pied</span></div>
       <div class="stat"><b id="days">—</b><span>Jours avant le réveillon</span></div>
@@ -276,7 +276,7 @@ footer h2 .r{color:var(--red)}
       <p class="fade">Des propositions pour vous aiguiller, rien d’obligatoire. Les marques que j’aime : Uniqlo, Lacoste, Ralph Lauren. Couleurs sobres de préférence.</p>
     </div>
     <div class="tabs fade" id="tabs" role="tablist">
-      <button class="on" data-f="all">Tout</button><button data-f="chemise">Chemises</button><button data-f="polo">Polos &amp; mailles</button><button data-f="pantalon">Pantalons</button><button data-f="manteau">Manteau</button><button data-f="accessoire">Accessoires</button>
+      <button class="on" data-f="all">Tout</button><button data-f="chemise">Chemises</button><button data-f="polo">Polos</button><button data-f="pantalon">Pantalons</button><button data-f="accessoire">Accessoires</button>
     </div>
     <div class="cards" id="list"></div>
     <p class="note">Prix relevés fin novembre 2026. Ils peuvent varier selon les coloris et les promotions. Chaque photo mène directement à la fiche produit.</p>
@@ -315,9 +315,8 @@ const items=[
  {cat:'chemise',brand:'Uniqlo',name:'Chemise Oxford',d:'Coton Oxford à texture fine, coupe regular. Idéale le vendredi.',price:'39,90',size:'M',col:'Bleu',img:'https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/450259/item/goods_64_450259_3x4.jpg?width=900',url:'https://www.uniqlo.com/fr/fr/products/E450259-000/00?colorDisplayCode=64'},
  {cat:'chemise',brand:'Ralph Lauren',name:'Chemise Oxford Custom Fit',d:'Le classique Ralph Lauren avec le petit logo brodé. Coupe Custom Fit, ajustée sans être serrée.',price:'109',from:true,size:'M',col:'Bleu',img:'https://img01.ztat.net/article/spp-media-p1/0ccc5125cf1d4c9095e9789d20a96013/5a54fe5a63264621ae9cf8ff07163bb8.jpg?imwidth=800&filter=packshot',url:'https://www.zalando.fr/polo-ralph-lauren-custom-fit-oxford-shirt-chemise-blue-po222d0iu-k11.html'},
  {cat:'polo',brand:'Lacoste',name:'Polo L.12.12 manches longues',d:'Le polo iconique en piqué de coton, coupe classic fit.',price:'120',size:'M (taille 4)',col:'Bleu nuit',img:'https://image1.lacoste.com/dw/image/v2/AAQM_PRD/on/demandware.static/Sites-FR-Site/Sites-master/fr/dw96c33961/L1312_166_20.jpg?imwidth=900&impolicy=pctp',url:'https://www.lacoste.com/fr/lacoste/homme/vetements/polos/manches-longues/L1312-00.html?color=166'},
- {cat:'polo',brand:'Uniqlo',name:'Pull half zip 100 % laine mérinos',d:'Col zippé, maille fine et chaude. Par-dessus une chemise, c’est parfait.',price:'49,90',size:'M',col:'Bleu marine',img:'https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486068/item/goods_69_486068_3x4.jpg?width=900',url:'https://www.uniqlo.com/fr/fr/products/E486068-000/00?colorDisplayCode=69'},
+ {cat:'pantalon',brand:'Uniqlo',name:'Pantalon large plissé en jersey brossé',d:'Pantalon à pinces en jersey brossé, chaud et souple. Coupe ample, très chic en hiver.',price:'49,90',size:'M (≈ 42)',col:'Gris foncé',img:'https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/487232/item/goods_08_487232_3x4.jpg?width=900',url:'https://www.uniqlo.com/fr/fr/products/E487232-000/00?colorDisplayCode=08'},
  {cat:'pantalon',brand:'Uniqlo',name:'Pantalon large plissé',d:'Pantalon à pinces, coupe ample et droite. Habillé sans être guindé.',price:'49,90',size:'M (≈ 42)',col:'Bleu marine',img:'https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/462197/item/goods_69_462197_3x4.jpg?width=900',url:'https://www.uniqlo.com/fr/fr/products/E462197-000/00?colorDisplayCode=69'},
- {cat:'manteau',brand:'Uniqlo',name:'Manteau BLOCKTECH',d:'Manteau long et sobre, coupe-vent et déperlant. Se porte sur une chemise ou un pull.',price:'109,90',was:'129,90',size:'M',col:'Bleu marine',img:'https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482235/item/goods_69_482235_3x4.jpg?width=900',url:'https://www.uniqlo.com/fr/fr/products/E482235-000/00?colorDisplayCode=69'},
  {cat:'accessoire',brand:'Rains',name:'Trousse de toilette Wash Bag Large',d:'Tissu imperméable signature Rains, grand compartiment.',price:'44,95',size:'Taille unique',col:'Noir',fit:'c',img:'https://img01.ztat.net/article/spp-media-p1/7ca94e5578aa403599537fd913e6b533/3e1a874c4ee14f618d01b1b27c46b0ee.jpg?imwidth=800&filter=packshot',url:'https://www.zalando.fr/rains-wash-bag-large-unisex-trousse-de-toilette-black-ri054h01k-q11.html'},
  {cat:'accessoire',brand:'Rituals',name:'Bâtonnets parfumés The Ritual of Oudh',d:'Parfum d’intérieur boisé, oud et patchouli. 450 ml, jusqu’à cinq mois.',price:'40,72',was:'50,90',size:'450 ml',col:'Oudh',fit:'c',img:'https://rituals.scene7.com/is/image/rituals/1117412-rituals-oudh-patchouli-fragrancesticks-450ml:4-by-3?fmt=webp-alpha&hei=1140&resMode=sharp2&wid=1520',url:'https://www.rituals.com/fr-fr/the-ritual-of-oudh-fragrance-sticks-1117412.html'},
  {cat:'accessoire',brand:'Redecker',name:'Grand chausse-pied en hêtre',d:'64 cm de long pour se chausser sans se baisser, avec lanière en cuir.',price:'20,14',size:'64 cm',col:'Hêtre huilé',fit:'c',img:'https://static01.galaxus.com/productimages/1/1/5/8/1/7/9/2/3/0/9/6/8/2/5/2/6/5/5/f1f0b00d-6aea-4c83-b366-c3c7ea50a1aa_cropped.jpg_sea.jpeg',url:'https://www.galaxus.fr/fr/s2/product/buerstenhaus-redecker-chausse-pieds-chausse-pied-12442077'}
@@ -342,7 +341,7 @@ tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)retur
   if(s)r.animate([{opacity:0,transform:'translateY(14px)'},{opacity:1,transform:'none'}],{duration:600,delay:i*40,easing:'cubic-bezier(.16,1,.3,1)',fill:'backwards'});});});
 
 /* marquee */
-const w=['Apple Watch','✦','Mocassins Finsbury','✦','Chemises','✦','Polos','✦','Half zip','✦','Manteau','✦','Rains','✦','Rituals','✦'];
+const w=['Apple Watch','✦','Mocassins Finsbury','✦','Chemises','✦','Polos','✦','Rains','✦','Rituals','✦'];
 const h=w.map(x=>`<span class="${x==='✦'?'s':''}">${x}</span>`).join('');
 document.getElementById('mq').innerHTML=h+h+h;
 
